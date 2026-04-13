@@ -69,6 +69,8 @@
     {
         if (input.Contains("how are you"))
             return "I'm running securely, thank you for asking!\n";
+        else if (input.Contains("thank you"))
+            return "It is my pleasure. Enjoy the rest of your day!\n";
         else if (input.Contains("purpose") || input.Contains("what do you do"))
             return "I help you learn how to stay safe online and avoid cyber threats.\n";
         else if (input.Contains("password"))
